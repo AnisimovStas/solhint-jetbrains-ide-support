@@ -20,12 +20,17 @@
         modern JetBrains IDE versions, ensuring smooth integration and up-to-date
         features.
 
+        This is an early version of the integration. I would greatly appreciate any
+        feedback on bugs or issues you encounter, as well as contributions to help
+        improve the plugin.
+
         To get started, after installing the plugin, make sure to configure the paths
         for solhint and node in Settings → Solhint Plugin Settings. This step is required
         for the plugin to work correctly.
 
         If you find this plugin helpful, please consider giving us a star on GitHub
         as a token of appreciation!
+        https://github.com/AnisimovStas/solhint-jetbrains-ide-support
     </description>
 
 </idea-plugin>
